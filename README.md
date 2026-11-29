@@ -37,7 +37,7 @@ Total: **38,195** lines of code across **189** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 243 · **Forks**: 18 · **Open issues**: 40 · **Contributors**: 118
+- **Stars**: 244 · **Forks**: 18 · **Open issues**: 40 · **Contributors**: 118
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **38,195** lines of code across **189** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 17 | 4 | 0 | 0 | 54 |
-| last60d | 2026-09-29 | 4 | 25 | 9 | 2 | 0 | 90 |
-| 90d | 2026-08-30 | 7 | 28 | 10 | 2 | 0 | 114 |
-| last180d | 2026-06-01 | 20 | 80 | 14 | 3 | 0 | 390 |
-| 360d | 2025-12-03 | 50 | 206 | 17 | 8 | 3 | 678 |
-| last720d | 2024-12-08 | 100 | 527 | 22 | 25 | 3 | 1809 |
+| 30d | 2026-10-30 | 2 | 17 | 4 | 0 | 0 | 35 |
+| last60d | 2026-09-30 | 4 | 25 | 9 | 2 | 0 | 90 |
+| 90d | 2026-08-31 | 7 | 28 | 10 | 2 | 0 | 109 |
+| last180d | 2026-06-02 | 20 | 80 | 14 | 3 | 0 | 387 |
+| 360d | 2025-12-04 | 50 | 204 | 17 | 8 | 3 | 669 |
+| last720d | 2024-12-09 | 100 | 525 | 22 | 25 | 3 | 1809 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for oma lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:48:21Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:39:27Z._
