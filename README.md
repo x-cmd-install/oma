@@ -14,11 +14,11 @@ x install oma
 
 ## Code insight
 
-Total: **38,539** lines of code across **191** files in the top 5 languages.
+Total: **38,553** lines of code across **191** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 32,942 | 819 | 5,193 | 153 |
+| Rust | 32,956 | 822 | 5,205 | 153 |
 | C | 1,463 | 1 | 22 | 1 |
 | FreeMarker | 1,378 | 0 | 3 | 3 |
 | Toml | 925 | 235 | 74 | 28 |
@@ -32,27 +32,27 @@ Total: **38,539** lines of code across **191** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.28.4` (2026-11-18)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-19
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 243 · **Forks**: 18 · **Open issues**: 40 · **Contributors**: 119
+- **Stars**: 244 · **Forks**: 18 · **Open issues**: 40 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 310 · **Merged PRs**: 760 · **Open PRs**: 24 · **Closed issues**: 37 · **Open issues**: 3 · **Commits**: 5135
+- **Releases**: 310 · **Merged PRs**: 762 · **Open PRs**: 22 · **Closed issues**: 37 · **Open issues**: 3 · **Commits**: 5147
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 1 | 2 | 0 | 0 | 20 |
-| last60d | 2026-10-20 | 4 | 23 | 5 | 0 | 0 | 90 |
-| 90d | 2026-09-20 | 6 | 27 | 11 | 2 | 0 | 116 |
-| last180d | 2026-06-22 | 19 | 69 | 15 | 3 | 0 | 362 |
-| 360d | 2025-12-24 | 49 | 198 | 18 | 7 | 3 | 677 |
-| last720d | 2024-12-29 | 100 | 487 | 23 | 24 | 3 | 1700 |
+| 30d | 2026-11-20 | 0 | 3 | 3 | 0 | 0 | 30 |
+| last60d | 2026-10-21 | 4 | 25 | 3 | 0 | 0 | 100 |
+| 90d | 2026-09-21 | 6 | 28 | 9 | 2 | 0 | 126 |
+| last180d | 2026-06-23 | 19 | 70 | 13 | 3 | 0 | 372 |
+| 360d | 2025-12-25 | 49 | 194 | 16 | 7 | 3 | 687 |
+| last720d | 2024-12-30 | 100 | 486 | 21 | 22 | 3 | 1697 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for oma lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:01:49Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:01:42Z._
