@@ -47,12 +47,12 @@ Total: **38,553** lines of code across **191** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 3 | 0 | 0 | 30 |
-| last60d | 2026-10-27 | 2 | 21 | 3 | 0 | 0 | 82 |
-| 90d | 2026-09-27 | 4 | 28 | 8 | 2 | 0 | 116 |
-| last180d | 2026-06-29 | 19 | 68 | 13 | 3 | 0 | 364 |
-| 360d | 2025-12-31 | 46 | 190 | 15 | 7 | 3 | 666 |
-| last720d | 2025-01-05 | 100 | 479 | 21 | 22 | 3 | 1670 |
+| 30d | 2026-11-27 | 0 | 2 | 3 | 0 | 0 | 13 |
+| last60d | 2026-10-28 | 2 | 21 | 3 | 0 | 0 | 67 |
+| 90d | 2026-09-28 | 4 | 28 | 8 | 2 | 0 | 116 |
+| last180d | 2026-06-30 | 19 | 66 | 13 | 3 | 0 | 338 |
+| 360d | 2026-01-01 | 46 | 189 | 15 | 7 | 3 | 658 |
+| last720d | 2025-01-06 | 100 | 478 | 21 | 22 | 3 | 1666 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for oma lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:58:30Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:19Z._
