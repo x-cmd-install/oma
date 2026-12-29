@@ -14,11 +14,11 @@ x install oma
 
 ## Code insight
 
-Total: **38,553** lines of code across **191** files in the top 5 languages.
+Total: **38,555** lines of code across **191** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 32,956 | 822 | 5,205 | 153 |
+| Rust | 32,958 | 822 | 5,205 | 153 |
 | C | 1,463 | 1 | 22 | 1 |
 | FreeMarker | 1,378 | 0 | 3 | 3 |
 | Toml | 925 | 235 | 74 | 28 |
@@ -32,7 +32,7 @@ Total: **38,553** lines of code across **191** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.28.4` (2026-11-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-29
 - **Assets in release**: 11
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **38,553** lines of code across **191** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 310 · **Merged PRs**: 762 · **Open PRs**: 22 · **Closed issues**: 37 · **Open issues**: 3 · **Commits**: 5147
+- **Releases**: 310 · **Merged PRs**: 765 · **Open PRs**: 22 · **Closed issues**: 37 · **Open issues**: 3 · **Commits**: 5150
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 2 | 3 | 0 | 0 | 13 |
-| last60d | 2026-10-29 | 2 | 20 | 3 | 0 | 0 | 67 |
-| 90d | 2026-09-29 | 4 | 28 | 8 | 2 | 0 | 116 |
-| last180d | 2026-07-01 | 18 | 64 | 13 | 3 | 0 | 338 |
-| 360d | 2026-01-02 | 46 | 189 | 15 | 7 | 3 | 658 |
-| last720d | 2025-01-07 | 100 | 478 | 21 | 22 | 3 | 1663 |
+| 30d | 2026-11-29 | 0 | 5 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 23 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 4 | 31 | 8 | 2 | 0 | 0 |
+| last180d | 2026-07-02 | 18 | 64 | 13 | 3 | 0 | 0 |
+| 360d | 2026-01-03 | 46 | 192 | 15 | 7 | 3 | 0 |
+| last720d | 2025-01-08 | 100 | 479 | 21 | 22 | 3 | 1664 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for oma lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:44:12Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:12:20Z._
